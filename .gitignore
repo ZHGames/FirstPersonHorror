@@ -1,0 +1,44 @@
+
+# Unreal Engine generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Visual Studio local files
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.sln.docstates
+*.code-workspace
+
+# Ignore automation solution files
+Automation_*.sln
+Automation_*.slnx
+
+# Ignore modern Visual Studio solution files
+*.slnx
+
+# Keep traditional .sln files
+
+# Local secrets and operating system files
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+__pycache__/
+*.pyc
+*.blend[0-9]
