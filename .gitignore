@@ -42,3 +42,5 @@ Desktop.ini
 __pycache__/
 *.pyc
 *.blend[0-9]
+/tmp/
+/temp/
